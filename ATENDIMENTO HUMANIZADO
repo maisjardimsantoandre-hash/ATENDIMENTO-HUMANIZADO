@@ -1,0 +1,115 @@
+{
+  "title": "Quiz: Princípios do Atendimento Humanizado",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Qual é o princípio fundamental do Atendimento Humanizado?",
+      "options": [
+        {"text": "Priorizar a eficiência máxima e a rápida rotatividade dos clientes/pacientes.", "isCorrect": false},
+        {"text": "Focar exclusivamente no diagnóstico e tratamento técnico da condição apresentada.", "isCorrect": false},
+        {"text": "Tratar o indivíduo de forma integral, respeitando sua subjetividade, autonomia e dignidade.", "isCorrect": true},
+        {"text": "Reduzir ao máximo o tempo de interação para otimizar os recursos do serviço.", "isCorrect": false}
+      ],
+      "rationale": "O Atendimento Humanizado é definido pelo respeito à individualidade, autonomia e pela visão do ser humano em suas múltiplas dimensões, garantindo a dignidade."
+    },
+    {
+      "id": 2,
+      "question": "O que distingue a EMPATIA da SIMPATIA no contexto do Atendimento Humanizado?",
+      "options": [
+        {"text": "Simpatia é a capacidade de sentir o que o outro sente; Empatia é apenas concordar com os sentimentos do outro.", "isCorrect": false},
+        {"text": "Empatia é a capacidade de se colocar no lugar do outro e compreender seus sentimentos e perspectivas, sem absorvê-los.", "isCorrect": true},
+        {"text": "Simpatia é uma habilidade de comunicação formal; Empatia é um traço de personalidade inato.", "isCorrect": false},
+        {"text": "Empatia exige que o profissional resolva o problema imediatamente, enquanto Simpatia apenas conforta.", "isCorrect": false}
+      ],
+      "rationale": "A empatia envolve a compreensão da perspectiva e dos sentimentos do outro, mantendo uma distância emocional saudável para oferecer suporte eficaz."
+    },
+    {
+      "id": 3,
+      "question": "Qual é a principal função da ESCUTA ATIVA em uma interação de atendimento humanizado?",
+      "options": [
+        {"text": "Garantir que o profissional domine a conversa, direcionando o foco apenas para informações técnicas.", "isCorrect": false},
+        {"text": "Permitir que o profissional comece a formular a resposta ou solução enquanto o outro ainda está falando.", "isCorrect": false},
+        {"text": "Demonstrar atenção plena, confirmando o entendimento da mensagem e incentivando o relato completo do cliente/paciente.", "isCorrect": true},
+        {"text": "Coletar informações apenas sobre a queixa principal, ignorando aspectos emocionais ou sociais.", "isCorrect": false}
+      ],
+      "rationale": "A escuta ativa é um processo que confirma o entendimento (com paráfrases e resumos) e valida a experiência do outro, incentivando a comunicação aberta."
+    },
+    {
+      "id": 4,
+      "question": "No contexto da saúde, o que significa o princípio da AUTONOMIA do paciente?",
+      "options": [
+        {"text": "A capacidade do paciente de escolher o melhor tratamento sem a intervenção ou opinião do profissional.", "isCorrect": false},
+        {"text": "O direito do paciente de participar ativamente das decisões sobre seu cuidado e de consentir ou recusar procedimentos propostos.", "isCorrect": true},
+        {"text": "A obrigação do profissional de saúde de tomar todas as decisões para o bem-estar do paciente, independentemente de sua vontade.", "isCorrect": false},
+        {"text": "A liberação do paciente para deixar o tratamento a qualquer momento, sem necessidade de alta médica.", "isCorrect": false}
+      ],
+      "rationale": "A autonomia é o direito de decidir sobre o próprio corpo e tratamento, após ter recebido todas as informações necessárias, um conceito conhecido como consentimento informado."
+    },
+    {
+      "id": 5,
+      "question": "Qual dos seguintes comportamentos é uma barreira comum na comunicação e prejudica o atendimento humanizado?",
+      "options": [
+        {"text": "Fazer contato visual e utilizar linguagem corporal aberta.", "isCorrect": false},
+        {"text": "Utilizar jargões técnicos ou linguagem excessivamente formal sem explicar o significado.", "isCorrect": true},
+        {"text": "Perguntar sobre a opinião e as expectativas do cliente/paciente.", "isCorrect": false},
+        {"text": "Garantir que o ambiente de atendimento seja privado e livre de interrupções.", "isCorrect": false}
+      ],
+      "rationale": "A linguagem técnica ou formal demais cria uma barreira de compreensão e dificulta a participação ativa do cliente/paciente nas decisões."
+    },
+    {
+      "id": 6,
+      "question": "O que significa 'abordagem holística' ou 'integral' no Atendimento Humanizado?",
+      "options": [
+        {"text": "Priorizar o uso de terapias alternativas e naturais em vez de tratamentos convencionais.", "isCorrect": false},
+        {"text": "Concentrar-se estritamente na doença, separando-a do contexto de vida do indivíduo.", "isCorrect": false},
+        {"text": "Considerar a pessoa em suas dimensões biológica, psicológica, social, cultural e espiritual durante o cuidado.", "isCorrect": true},
+        {"text": "Garantir que o paciente seja atendido por um único profissional especializado em todas as áreas.", "isCorrect": false}
+      ],
+      "rationale": "A abordagem integral ou holística reconhece que o bem-estar da pessoa depende do equilíbrio de todos esses aspectos, e não apenas do físico."
+    },
+    {
+      "id": 7,
+      "question": "No contexto da Comunicação Não-Violenta (CNV), qual é o primeiro passo essencial para se comunicar de forma humanizada?",
+      "options": [
+        {"text": "Fazer um julgamento moral rápido sobre o comportamento da outra pessoa.", "isCorrect": false},
+        {"text": "Expressar a emoção sentida de forma intensa e direta.", "isCorrect": false},
+        {"text": "Fazer uma observação clara e livre de juízos de valor sobre o que ocorreu.", "isCorrect": true},
+        {"text": "Pedir imediatamente que a pessoa mude seu comportamento.", "isCorrect": false}
+      ],
+      "rationale": "O primeiro passo da CNV é descrever a situação de forma objetiva, focando nos fatos observáveis (o que aconteceu), antes de se conectar com sentimentos, necessidades e pedidos."
+    },
+    {
+      "id": 8,
+      "question": "Um ambiente físico 'acolhedor' em um serviço de atendimento humanizado deve priorizar:",
+      "options": [
+        {"text": "A rigidez e a formalidade para transmitir seriedade e profissionalismo.", "isCorrect": false},
+        {"text": "A funcionalidade e a padronização, ignorando elementos de conforto e personalização.", "isCorrect": false},
+        {"text": "O conforto, a privacidade, a segurança e a acessibilidade, promovendo a sensação de bem-estar e respeito.", "isCorrect": true},
+        {"text": "A presença constante de tecnologia de ponta em detrimento do contato humano.", "isCorrect": false}
+      ],
+      "rationale": "O acolhimento físico se refere a um ambiente que atende às necessidades básicas de conforto, privacidade e segurança, reduzindo a ansiedade do indivíduo."
+    },
+    {
+      "id": 9,
+      "question": "Qual é a relação entre Atendimento Humanizado e a gestão de conflitos?",
+      "options": [
+        {"text": "O atendimento humanizado não tem relação com conflitos, que devem ser resolvidos pela gerência.", "isCorrect": false},
+        {"text": "Deve-se evitar o conflito a qualquer custo, sempre concordando com a posição do cliente/paciente.", "isCorrect": false},
+        {"text": "O foco é utilizar a escuta ativa e a comunicação respeitosa para entender a necessidade subjacente ao conflito.", "isCorrect": true},
+        {"text": "O profissional deve sempre impor sua autoridade e conhecimento técnico para resolver o conflito rapidamente.", "isCorrect": false}
+      ],
+      "rationale": "O atendimento humanizado trata o conflito como uma oportunidade de diálogo, buscando a raiz da insatisfação e uma solução que honre a dignidade de ambas as partes."
+    },
+    {
+      "id": 10,
+      "question": "Qual a principal consequência esperada ao se adotar o Atendimento Humanizado em um serviço?",
+      "options": [
+        {"text": "Diminuição da satisfação do cliente/paciente devido ao foco nas emoções e não na rapidez.", "isCorrect": false},
+        {"text": "Aumento do estresse e do tempo de espera para todos os atendimentos.", "isCorrect": false},
+        {"text": "Melhoria na adesão ao tratamento/serviço e na construção de um vínculo de confiança entre as partes.", "isCorrect": true},
+        {"text": "Exclusão da necessidade de treinamento técnico contínuo para os profissionais.", "isCorrect": false}
+      ],
+      "rationale": "A pessoa que se sente ouvida, respeitada e participante tende a confiar mais no profissional e a seguir as orientações, resultando em melhores resultados e maior satisfação."
+    }
+  ]
+}
